@@ -35,6 +35,7 @@ window.RECORRA_CONFIG = {
   googleAds: { id: "", conversaoCompra: "", conversaoLead: "" },
 
   // Dados do responsável, exibidos no aviso do formulário, no rodapé, na seção "Sobre", nos termos e na privacidade.
+  // Ao mudar algo aqui, atualize também os mesmos dados gravados em index.html, privacidade.html e termos.html.
   // razaoSocial: o nome que consta no CNPJ. endereco e telefone: os que você quer exibir publicamente.
   empresa: {
     nomeFantasia: "OlimpoIT",
