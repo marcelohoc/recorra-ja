@@ -34,10 +34,13 @@ window.RECORRA_CONFIG = {
   // Lead = pedido de análise grátis enviado.
   googleAds: { id: "", conversaoCompra: "", conversaoLead: "" },
 
-  // Dados do responsável, exibidos no rodapé e nos termos.
+  // Dados do responsável, exibidos no aviso do formulário, no rodapé, na seção "Sobre", nos termos e na privacidade.
+  // razaoSocial: o nome que consta no CNPJ. endereco e telefone: os que você quer exibir publicamente.
   empresa: {
     razaoSocial: "OlimpoIT",
     cnpj: "61.824.551/0001-64",
+    endereco: "",
+    telefone: "",
     email: "contato@olimpoit.com.br"
   }
 };

@@ -20,10 +20,10 @@
 <header class="topo"><div class="wrap topo-in"><a class="logo" href="index.html">Recorra Já</a><a class="btn btn-sm" href="index.html#analisar">Analisar grátis</a></div></header>
 <main class="legal"><div class="wrap estreito">
   <h1>Política de privacidade</h1>
-  <p class="muted">Última atualização: 23/11/2026</p>
+  <p class="muted">Última atualização: 22/12/2026</p>
 
   <h2>1. Quem trata seus dados</h2>
-  <p>O controlador dos dados é <span class="emp-nome">[razão social]</span>, <span class="emp-cnpj">[CNPJ]</span>. Encarregado (DPO) e canal para exercer seus direitos: <span class="emp-email">[e-mail]</span>.</p>
+  <p>O controlador dos dados é <span class="emp-nome">[razão social]</span>, <span class="emp-cnpj">[CNPJ]</span>, empresa privada sem vínculo com órgãos públicos, com sede em <span class="emp-endereco">[endereço]</span>. Encarregado (DPO) e canal para exercer seus direitos: <span class="emp-email">[e-mail]</span><span class="emp-telefone-sep"></span>.</p>
 
   <h2>2. Quais dados coletamos</h2>
   <ul>
@@ -69,6 +69,7 @@
     var e = (window.RECORRA_CONFIG || {}).empresa || {};
     function set(cls, v) { document.querySelectorAll(cls).forEach(function (el) { if (v) el.textContent = v; }); }
     set(".emp-nome", e.razaoSocial); set(".emp-cnpj", e.cnpj ? "CNPJ " + e.cnpj : ""); set(".emp-email", e.email);
+    set(".emp-endereco", e.endereco); set(".emp-telefone-sep", e.telefone ? " ou pelo telefone " + e.telefone : "");
   })();
 </script>
 </body>

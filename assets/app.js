@@ -88,13 +88,15 @@
 
   // ---------- Rodapé e WhatsApp ----------
   var emp = C.empresa || {};
-  if ($("dados-empresa")) {
-    var partes = [];
-    if (emp.razaoSocial) partes.push(esc(emp.razaoSocial));
-    if (emp.cnpj) partes.push("CNPJ " + esc(emp.cnpj));
-    if (emp.email) partes.push('<a href="mailto:' + esc(emp.email) + '">' + esc(emp.email) + "</a>");
-    $("dados-empresa").innerHTML = partes.join(" · ");
-  }
+  var partesEmpresa = [];
+  if (emp.razaoSocial) partesEmpresa.push(esc(emp.razaoSocial));
+  if (emp.cnpj) partesEmpresa.push("CNPJ " + esc(emp.cnpj));
+  if (emp.endereco) partesEmpresa.push(esc(emp.endereco));
+  if (emp.telefone) partesEmpresa.push("Tel. " + esc(emp.telefone));
+  if (emp.email) partesEmpresa.push('<a href="mailto:' + esc(emp.email) + '">' + esc(emp.email) + "</a>");
+  if ($("dados-empresa")) $("dados-empresa").innerHTML = partesEmpresa.join(" · ");
+  if ($("empresa-sobre")) $("empresa-sobre").innerHTML = "<b>Empresa responsável:</b> " + partesEmpresa.join(" · ");
+  if (emp.razaoSocial) document.querySelectorAll(".emp-nome").forEach(function (el) { el.textContent = emp.razaoSocial; });
   var wf = $("whats-flutuante");
   if (wf && C.whatsapp) {
     wf.href = linkWhats("Olá! Recebi uma multa e quero saber se dá para recorrer.");

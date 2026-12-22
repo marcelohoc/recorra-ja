@@ -28,8 +28,8 @@
 <header class="topo">
   <div class="wrap topo-in">
     <a class="logo" href="#" aria-label="Recorra Já — início">
-      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 30 16 16 30 2 16Z" fill="#ffc533"/><path d="m10 16.5 4 4 8-9" fill="none" stroke="#0b2545" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>Recorra Já</span>
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="8" fill="#ff8a3d"/><path d="m10 16.5 4 4 8-9" fill="none" stroke="#0b2545" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Recorra Já <small class="logo-por">por OlimpoIT</small></span>
     </a>
     <a class="btn btn-sm" href="#analisar">Analisar grátis</a>
   </div>
@@ -42,9 +42,9 @@
   <div class="wrap hero-in">
     <div>
       <p class="selo">Serviço privado da OlimpoIT, independente dos órgãos de trânsito</p>
-      <h1>Análise de notificação de trânsito</h1>
+      <h1>Defesa de multa de trânsito, com análise grátis</h1>
       <p class="sub">Envie sua notificação para receber uma análise preliminar gratuita, com auxílio de IA. Se houver uma opção de defesa, você decide se quer contratar a elaboração. Você assina e protocola no órgão competente. Não garantimos o cancelamento da multa.</p>
-      <p><a href="#sobre">Quem opera o Recorra Já</a></p>
+      <p><a class="link-claro" href="#sobre">Quem opera o Recorra Já</a></p>
       <a class="btn btn-lg" href="#analisar">Analisar minha multa grátis</a>
       <ul class="garantias">
         <li>Análise em ~2 minutos</li>
@@ -55,7 +55,7 @@
     <div class="hero-card" aria-hidden="true">
       <div class="hc-top"><span class="hc-dot"></span>Exemplo ilustrativo de análise</div>
       <div class="hc-row forte"><b>Forte</b> Notificação enviada após 30 dias</div>
-      <div class="hc-row media"><b>Média</b> Radar sem data de aferição do Inmetro</div>
+      <div class="hc-row media"><b>Média</b> Radar sem data de aferição</div>
       <div class="hc-row media"><b>Média</b> Pode virar advertência por escrito</div>
       <div class="hc-prazo">Prazo para defesa: <b>12 dias</b></div>
     </div>
@@ -79,16 +79,16 @@
   <div class="wrap two-col">
     <div>
       <h2>O que a análise confere</h2>
-      <p class="muted">Os pontos que a lei exige que o órgão cumpra, com base no texto atual do Código de Trânsito e nas resoluções do CONTRAN.</p>
+      <p class="muted">Os pontos que a lei exige que o órgão cumpra, com base no texto atual do Código de Trânsito Brasileiro e nas normas que o complementam.</p>
     </div>
     <ul class="check">
       <li>Prazo de 30 dias para a notificação ser expedida</li>
       <li>Dados obrigatórios do auto de infração (art. 280)</li>
-      <li>Radar: aferição do Inmetro, placa legível, tolerância</li>
+      <li>Radar: aferição em dia, placa legível, tolerância</li>
       <li>Enquadramento correto da infração</li>
       <li>Direito à advertência por escrito</li>
       <li>Lei Seca e recusa ao bafômetro: procedimento do agente</li>
-      <li>Prazos de defesa, JARI e CETRAN</li>
+      <li>Prazos de defesa e de recurso</li>
       <li>Risco de suspensão por pontos ou por infração</li>
     </ul>
   </div>
@@ -109,8 +109,11 @@
   <div class="wrap estreito">
     <div id="painel-form">
       <h2>Analisar minha multa grátis</h2>
-      <p class="muted">Você está enviando a notificação à OlimpoIT, responsável pelo Recorra Já. O arquivo é usado para analisar o caso; o WhatsApp e o e-mail servem para contato e acompanhamento.</p>
-      <p class="nota">Envie apenas a notificação solicitada. Não informe senha, código de acesso do gov.br ou dados de cartão. Se contratar a defesa, a cobrança será feita no Mercado Pago. Consulte a <a href="privacidade.html">Política de Privacidade</a>.</p>
+      <div class="aviso-privado" role="note">
+        <b>Atenção: este é um serviço privado e pago.</b> O Recorra Já é da <span class="emp-nome">OlimpoIT</span>. Não somos órgão público, não temos vínculo com nenhum órgão de trânsito e este envio não protocola defesa nem recurso.
+      </div>
+      <p class="muted">O arquivo é usado só para analisar o seu caso; o WhatsApp e o e-mail servem para contato e acompanhamento.</p>
+      <p class="nota">Envie apenas a notificação. Não informe senhas nem dados de cartão. Se contratar a defesa, a cobrança será feita no Mercado Pago. Consulte a <a href="privacidade.html">Política de Privacidade</a>.</p>
 
       <form id="form" novalidate>
         <label class="upload" id="upload">
@@ -181,10 +184,10 @@
 <section class="faq">
   <div class="wrap estreito">
     <h2>Perguntas frequentes</h2>
-    <details><summary>Preciso de advogado para recorrer?</summary><p>Não. A defesa prévia e os recursos à JARI e ao CETRAN são administrativos e podem ser apresentados pelo próprio motorista ou proprietário. Nós preparamos a peça; você assina e protocola (ou nos chama para ajudar).</p></details>
+    <details><summary>Preciso de advogado para recorrer?</summary><p>Não. A defesa prévia e os recursos de 1ª e 2ª instância são administrativos e podem ser apresentados pelo próprio motorista ou proprietário. Nós preparamos a peça; você assina e protocola (ou nos chama para ajudar).</p></details>
     <details><summary>Vocês garantem que a multa será cancelada?</summary><p>Não, e desconfie de quem garante. Quem decide é o órgão de trânsito. O que garantimos é uma defesa técnica, dentro do prazo, baseada nos erros reais encontrados na sua notificação.</p></details>
     <details><summary>Se eu recorrer, preciso pagar a multa antes?</summary><p>Não. O recurso pode ser apresentado sem pagar a multa (CTB, art. 286). Se você pagar e o recurso for aceito, tem direito à devolução corrigida.</p></details>
-    <details><summary>Como eu protocolo a defesa?</summary><p>Junto com a defesa você recebe um guia feito para o seu caso: como assinar, onde protocolar (pela Carteira Digital de Trânsito quando o órgão aceita, pelo canal indicado na própria notificação, pelos Correios com AR ou presencialmente), quais documentos anexar e o que acontece depois.</p></details>
+    <details><summary>Como eu protocolo a defesa?</summary><p>Junto com a defesa você recebe um guia feito para o seu caso: como assinar, onde protocolar (pelo canal indicado na própria notificação, pelos Correios com AR ou presencialmente), quais documentos anexar e o que acontece depois.</p></details>
     <details><summary>Quanto tempo leva?</summary><p>O diagnóstico sai em minutos. Depois do pagamento e dos seus dados, a defesa fica pronta em poucos minutos na maioria dos casos. Se o processamento demorar mais que o normal, você recebe a defesa por e-mail em até 24 horas úteis.</p></details>
     <details><summary>E se não houver ponto de defesa?</summary><p>Nós te avisamos no diagnóstico, antes de qualquer pagamento. Se, depois do pagamento, a elaboração automatizada da peça concluir que não há defesa possível, devolvemos 100% do valor.</p></details>
     <details><summary>O que vocês fazem com a foto da minha notificação?</summary><p>Usamos só para analisar a sua multa e preparar a sua defesa. Não vendemos nem compartilhamos seus dados para outros fins. Veja a <a href="privacidade.html">política de privacidade</a>.</p></details>
@@ -194,9 +197,9 @@
 <section id="sobre" class="como">
   <div class="wrap">
     <h2>Sobre o Recorra Já</h2>
-    <p>O Recorra Já é operado pela OlimpoIT. A análise preliminar da notificação é gratuita. A elaboração da defesa é opcional e paga; o protocolo é feito por você no canal oficial indicado na notificação.</p>
-    <p>Não somos um órgão público nem temos vínculo com Detran, PRF, SENATRAN ou outros órgãos de trânsito. A decisão sobre a autuação é do órgão competente.</p>
-    <p>Atendimento: <a href="mailto:contato@olimpoit.com.br">contato@olimpoit.com.br</a>. CNPJ: 61.824.551/0001-64.</p>
+    <p>O Recorra Já é um serviço privado da OlimpoIT. A análise preliminar da notificação é gratuita. A elaboração da defesa é opcional e paga; o protocolo é feito por você no canal indicado na própria notificação.</p>
+    <p>Não somos órgão público nem temos vínculo com qualquer órgão de trânsito ou do governo. A decisão sobre a autuação é do órgão que a emitiu.</p>
+    <p class="empresa-bloco" id="empresa-sobre"></p>
   </div>
 </section>
 
@@ -204,7 +207,7 @@
 
 <footer class="rodape">
   <div class="wrap">
-    <p><b>Recorra Já</b> — serviço privado de elaboração de defesas administrativas de trânsito. <b>Não somos órgão público, não temos vínculo com Detran, DER, PRF, prefeituras ou SENATRAN</b> e não somos escritório de advocacia. Resultado não garantido: a decisão é do órgão de trânsito.</p>
+    <p><b>Recorra Já</b> — serviço privado e pago de elaboração de defesas administrativas de trânsito. <b>Não somos órgão público nem temos vínculo com qualquer órgão de trânsito ou do governo</b>, e não somos escritório de advocacia. Resultado não garantido: a decisão é do órgão de trânsito.</p>
     <p id="dados-empresa"></p>
     <p><a href="termos.html">Termos de uso</a> · <a href="privacidade.html">Política de privacidade</a></p>
   </div>
