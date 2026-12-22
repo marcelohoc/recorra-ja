@@ -89,7 +89,7 @@
   // ---------- Rodapé e WhatsApp ----------
   var emp = C.empresa || {};
   var partesEmpresa = [];
-  if (emp.razaoSocial) partesEmpresa.push(esc(emp.razaoSocial));
+  if (emp.razaoSocial) partesEmpresa.push(esc(emp.nomeFantasia ? emp.nomeFantasia + " (" + emp.razaoSocial + ")" : emp.razaoSocial));
   if (emp.cnpj) partesEmpresa.push("CNPJ " + esc(emp.cnpj));
   if (emp.endereco) partesEmpresa.push(esc(emp.endereco));
   if (emp.telefone) partesEmpresa.push("Tel. " + esc(emp.telefone));

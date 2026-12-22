@@ -37,7 +37,8 @@ window.RECORRA_CONFIG = {
   // Dados do responsável, exibidos no aviso do formulário, no rodapé, na seção "Sobre", nos termos e na privacidade.
   // razaoSocial: o nome que consta no CNPJ. endereco e telefone: os que você quer exibir publicamente.
   empresa: {
-    razaoSocial: "OlimpoIT",
+    nomeFantasia: "OlimpoIT",
+    razaoSocial: "61.824.551 MARCELO HENRIQUE DE OLIVEIRA CAMILO",
     cnpj: "61.824.551/0001-64",
     endereco: "",
     telefone: "",
