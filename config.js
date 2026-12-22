@@ -40,8 +40,8 @@ window.RECORRA_CONFIG = {
     nomeFantasia: "OlimpoIT",
     razaoSocial: "61.824.551 MARCELO HENRIQUE DE OLIVEIRA CAMILO",
     cnpj: "61.824.551/0001-64",
-    endereco: "",
-    telefone: "",
+    endereco: "Av. Presidente João Goulart, 1, Umuarama, Osasco/SP, CEP 06036-048",
+    telefone: "(11) 97077-4334",
     email: "contato@olimpoit.com.br"
   }
 };
